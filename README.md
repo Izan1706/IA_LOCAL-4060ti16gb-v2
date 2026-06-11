@@ -66,9 +66,3 @@ Un aspecto fundamental del despliegue fue la resolución de bloqueos técnicos p
 
 ---
 *Documentación técnica elaborada por Izan.*
-"""
-
-with open('/mnt/data/README.md', 'w', encoding='utf-8') as f:
-    f.write(markdown_content)
-
-print("File generated: [file-tag: /mnt/data/README.md]")
