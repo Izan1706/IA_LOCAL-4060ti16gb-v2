@@ -1,4 +1,4 @@
-markdown_content = """# 🧠 Proyecto de Implantación de Inteligencia Artificial en Local (On-Premise)
+# 🧠 Proyecto de Implantación de Inteligencia Artificial en Local (On-Premise)
 
 ![Linux](https://img.shields.io/badge/OS-Linux_Ubuntu-orange?style=flat-square&logo=linux)
 ![Docker](https://img.shields.io/badge/Contenedores-Docker-blue?style=flat-square&logo=docker)
@@ -38,13 +38,13 @@ El ecosistema opera mediante una arquitectura híbrida dividida en microservicio
 
 *(Nota: Añade tus imágenes en una carpeta `/img` en tu repositorio y descomenta estas líneas)*
 
-<!--
+
 | Servicio | Interfaz |
 |---|---|
-| **Terminal / Ollama** | ![Ollama Pull](img/ollama_pull.png) |
-| **Open WebUI (Docker)** | ![Open WebUI](img/open_webui.png) |
-| **ComfyUI (Nodos)** | ![ComfyUI Workflow](img/comfyui.png) |
--->
+| **Terminal / Ollama** | ![Ollama Pull](image/ollama_pull.png) |
+| **Open WebUI (Docker)** | ![Open WebUI](image/open_webui.png) |
+| **ComfyUI (Nodos)** | ![ComfyUI Workflow](image/comfyui.png) |
+
 
 ---
 
