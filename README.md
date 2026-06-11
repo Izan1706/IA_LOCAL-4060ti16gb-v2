@@ -6,6 +6,10 @@
 ![Python](https://img.shields.io/badge/Entorno-Python_Venv-3776AB?style=flat-square&logo=python)
 ![Ollama](https://img.shields.io/badge/Backend-Ollama-white?style=flat-square&logo=ollama)
 
+Información mas detallada en mi pagina web: https://izan1706.github.io
+- Explicación extendida del objetivo
+- Manual/Tutorial paso a paso de montaje y despliegue
+
 ## 🎯 Objetivo
 El propósito de este proyecto es el despliegue de un ecosistema de Inteligencia Artificial de alto rendimiento operando de manera **100% local y aislada**. Ante la creciente necesidad de mantener la soberanía de los datos y garantizar la privacidad en entornos corporativos o laboratorios personales (homelabs), esta arquitectura elimina la dependencia de APIs de terceros (Cloud) garantizando una latencia mínima. 
 
