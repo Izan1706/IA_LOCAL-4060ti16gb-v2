@@ -6,7 +6,7 @@
 ![Python](https://img.shields.io/badge/Entorno-Python_Venv-3776AB?style=flat-square&logo=python)
 ![Ollama](https://img.shields.io/badge/Backend-Ollama-white?style=flat-square&logo=ollama)
 
-Información mas detallada en mi pagina web: https://izan1706.github.io
+Información mas detallada en mi pagina web: https://izan1706.github.io y /docs
 - Explicación extendida del objetivo
 - Manual/Tutorial paso a paso de montaje y despliegue
 
